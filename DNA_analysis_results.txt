@@ -1,0 +1,10 @@
+DNA SEQUENCE ANALYSIS
+=====================
+Sequence ID: NC_045512.2
+Sequence length: 29903
+A count: 8954
+T count: 9594
+G count: 5863
+C count: 5492
+GC content: 37.97%
+AT content: 62.03%
